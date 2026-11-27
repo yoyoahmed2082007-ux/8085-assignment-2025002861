@@ -1,0 +1,15 @@
+;NAME: Aya Ahmed Abdellateif 
+;ID : 2025002861
+;Section: 5
+;Q1 - 8-bit add with carry
+LDA 2500H
+MOV B,A 
+LDA 2501H 
+MVI C,00H
+ADD B
+JNC SKIP
+INR C
+SKIP: STA 2502H
+MOV A,C
+STA 2503H
+HLT
